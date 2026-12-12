@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Historial de escaneos (puede contener IP de tu red)
+portaudit-data/
+*.html
